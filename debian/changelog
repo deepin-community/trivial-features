@@ -1,3 +1,10 @@
+trivial-features (20210228.gitf6e8dd7-2) unstable; urgency=medium
+
+  * clisp-32bit.patch: new patch, fixes the 32-bit feature on CLISP.
+    This is needed for CFFI 0.24.1 (see #999799)
+
+ -- Sébastien Villemot <sebastien@debian.org>  Wed, 24 Nov 2021 16:05:31 +0100
+
 trivial-features (20210228.gitf6e8dd7-1) unstable; urgency=medium
 
   [ Debian Janitor ]
